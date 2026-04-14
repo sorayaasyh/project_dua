@@ -1,2 +1,1 @@
-# calc.py
-print("Kalkulator")
+print("Calculator App")
