@@ -1,7 +1,9 @@
 print("Calculator App")
 
-a = 5
-b = 3
+a = int(input("A: "))
+b = int(input("B: "))
 
 print("Tambah:", a + b)
 print("Kurang:", a - b)
+print("Kali:", a * b)
+print("Bagi:", a / b)
